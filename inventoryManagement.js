@@ -1,6 +1,25 @@
-// Write your code here
+// Create an array to store the product names
+const products = ["Laptop", "Phone", "Headphones", "Monitor"];
 
+// Display the first product in the inventory
+function logFirstProduct() {
+  console.log(products[0]);
+}
 
+// Add a new product to the inventory
+function addProduct(productName) {
+  products.push(productName);
+}
+
+// Update the name of a product using its position
+function updateProductName(position, newName) {
+  products[position] = newName;
+}
+
+// Remove the last product from the inventory
+function removeLastProduct() {
+  products.pop();
+}
 
 // Export the necessary parts for testing
 module.exports = {
